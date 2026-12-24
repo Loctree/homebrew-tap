@@ -1,30 +1,30 @@
 class Aicx < Formula
   desc "Search AI agent session history from a terminal or MCP"
   homepage "https://github.com/Loctree/aicx"
-  version "0.17.6"
+  version "0.17.7"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/Loctree/aicx/releases/download/v0.17.6/aicx-v0.17.6-aarch64-apple-darwin-slim.zip"
-      sha256 "821f3d09a87eeb2488b934858450de3adc6fc11b490f23c211b098118662f067"
+      url "https://github.com/Loctree/aicx/releases/download/v0.17.7/aicx-v0.17.7-aarch64-apple-darwin-slim.zip"
+      sha256 "25d0033a2180eec2871beaecfa78e0c6f851274d85b27b8d0a97a7108a37a8d6"
     end
 
     on_intel do
-      url "https://github.com/Loctree/aicx/releases/download/v0.17.6/aicx-v0.17.6-x86_64-apple-darwin-slim.zip"
-      sha256 "b4fd69e2148f134ff42307d729d933f393ced312db4a6e790aa7d83ea18c07c1"
+      url "https://github.com/Loctree/aicx/releases/download/v0.17.7/aicx-v0.17.7-x86_64-apple-darwin-slim.zip"
+      sha256 "ed1bbe452640ad954cdc9532c2df0fc784d4ff685d06231a6ac4e5290a165bd1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Loctree/aicx/releases/download/v0.17.6/aicx-v0.17.6-aarch64-linux-gnu-slim.tar.gz"
-      sha256 "95960eca9ddfb8421b39e6345270526a57141f43d09ada51d4513400ebf2b882"
+      url "https://github.com/Loctree/aicx/releases/download/v0.17.7/aicx-v0.17.7-aarch64-linux-gnu-slim.tar.gz"
+      sha256 "eab88a0e183ddb63798dc835c2146670536c6984f679bef0e9127ac938aa1f23"
     end
 
     on_intel do
-      url "https://github.com/Loctree/aicx/releases/download/v0.17.6/aicx-v0.17.6-x86_64-linux-gnu-slim.tar.gz"
-      sha256 "c441abc040c4d6e61f75f7d541fad9715357bdd7573921e696faa192d7d81ce6"
+      url "https://github.com/Loctree/aicx/releases/download/v0.17.7/aicx-v0.17.7-x86_64-linux-gnu-slim.tar.gz"
+      sha256 "775789bd301343148635190f951a3d018fbf476ba9be1feb6c7cbb246260d631"
     end
   end
 
