@@ -1,25 +1,25 @@
 class LoctLsp < Formula
   desc "Language server for Loctree structural code intelligence"
   homepage "https://loct.io"
-  version "0.17.5"
+  version "0.17.6"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.5/loctree-0.17.5-aarch64-apple-darwin.tar.gz"
-      sha256 "8582a6e2dce4bcbf2184c000e7101924de4800b95f4a59242d62439933548cc8"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.6/loctree-0.17.6-aarch64-apple-darwin.tar.gz"
+      sha256 "4b420a4c0b3d3005f125003c28cba707c2df1ffaa7bfbf1e906c18258c79c4de"
     end
 
     on_intel do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.5/loctree-0.17.5-x86_64-apple-darwin.tar.gz"
-      sha256 "1c1b07fec1ebfbd359d796068453d560277adb3d5626e816c7b3f7f31389edc3"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.6/loctree-0.17.6-x86_64-apple-darwin.tar.gz"
+      sha256 "8367c47757ad6419e0e4cb403d717725e4d455252d4155f4bc5f02eed77ccd9a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.5/loctree-0.17.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "42e935df67e91876200a98a2f3581304519fa5d389cf2ca0c5cc7de3053b1c89"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.6/loctree-0.17.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d9cac265a8303c89bb3293f802cfae1b82d218f448f74f3ef8433bb37c073d54"
     end
   end
 
