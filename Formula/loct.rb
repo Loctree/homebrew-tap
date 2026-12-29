@@ -1,27 +1,27 @@
 class Loct < Formula
   desc "Structural code intelligence for AI agents (loct, loctree, loctree-mcp, loctree-lsp)"
   homepage "https://loct.io"
-  version "0.17.7"
+  version "0.17.8"
   license "BUSL-1.1"
 
   conflicts_with "loctree", because: "both install loct, loctree, loctree-mcp, and loctree-lsp"
 
   on_macos do
     on_arm do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.7/loctree-0.17.7-aarch64-apple-darwin.tar.gz"
-      sha256 "009cb95fa939b4e45cb2645954bd37158190bdd794416dc0473d04f0699bb337"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.8/loctree-0.17.8-aarch64-apple-darwin.tar.gz"
+      sha256 "475e7833befd0f8c9c0033783ce9a886d312c9bd8bc770dccf755a7e9bbb50d1"
     end
 
     on_intel do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.7/loctree-0.17.7-x86_64-apple-darwin.tar.gz"
-      sha256 "a332e0e20a6068d45d8e32387a789215f93c6370b98043c46b603de069795031"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.8/loctree-0.17.8-x86_64-apple-darwin.tar.gz"
+      sha256 "a516e0434810576c4db3794da24fc8e19e85fb6fa592b391e03d8e304929d13b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.7/loctree-0.17.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f0be07eaedeffa3ccbd689c0f219a4ede776ba83e84292d0897bf7522af40e1e"
+      url "https://github.com/Loctree/loctree-release/releases/download/v0.17.8/loctree-0.17.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e52a968626c5ece51b72a0ad3614980a92f33676453faf27d6ad00fe27921ae"
     end
   end
 
